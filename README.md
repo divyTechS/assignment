@@ -105,14 +105,22 @@ assignment/
 │   │   ├── pages/         # Login, Register, Dashboard
 │   │   ├── components/    # Reusable components
 │   │   └── services/      # API client (Axios)
+│   ├── frontend_dev_log.txt        # Dev server output logs
+│   ├── frontend_build_log.txt      # Build output
 │   └── package.json
 ├── 📁 backend/            # Express.js API
 │   ├── models/            # User, Task schemas
 │   ├── routes/            # Auth, Profile, Tasks
 │   ├── middleware/        # JWT verification
+│   ├── postman_collection.json     # API testing collection
+│   ├── backend_run_log.txt         # Server startup logs
 │   └── package.json
 ├── 📄 SETUP_GUIDE.md      # Complete setup instructions
 ├── 📄 TESTING_REPORT.md   # Test results & validation
+├── 📄 QUICK_REFERENCE.md  # One-page quick start
+├── 📄 PROJECT_COMPLETION.md # Deliverables summary
+├── 📄 register_test.txt    # Register endpoint test
+├── 📄 login_test.txt       # Login endpoint test
 └── 📄 README.md           # This file
 ```
 
@@ -204,9 +212,20 @@ vercel
 
 - **[FULL SETUP GUIDE](./SETUP_GUIDE.md)** - Step-by-step setup for beginners
 - **[TESTING REPORT](./TESTING_REPORT.md)** - All endpoints tested & verified
+- **[QUICK REFERENCE](./QUICK_REFERENCE.md)** - One-page quick start guide
+- **[PROJECT COMPLETION](./PROJECT_COMPLETION.md)** - Deliverables & statistics
 - **[Troubleshooting](./SETUP_GUIDE.md#-troubleshooting)** - Common issues & fixes
 - **[API Reference](./SETUP_GUIDE.md#-api-documentation)** - All endpoints documented
 - **[Deployment Guide](./SETUP_GUIDE.md#-deployment-guide)** - Production deployment
+
+### 📋 Log Files & Reports
+
+- **`backend/postman_collection.json`** - Postman API collection for testing all endpoints
+- **`backend_run_log.txt`** - Backend server startup logs and output
+- **`frontend_dev_log.txt`** - Frontend development server logs and output
+- **`frontend_build_log.txt`** - Frontend build output and assets generated
+- **`register_test.txt`** - Registration endpoint test results
+- **`login_test.txt`** - Login endpoint test results
 
 ---
 
